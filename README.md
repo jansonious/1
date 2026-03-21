@@ -1,7 +1,23 @@
-# Emotion Detection Application 
-This project uses IBM Watson NLP to analyze text and detect emotions. 
+# Final Project
+
+## Emotion Detection Application
+
+This project implements an AI-based emotion detection system using IBM Watson NLP.
+
+The application:
+- Analyzes text input
+- Detects emotions such as anger, joy, sadness, fear, and disgust
+- Returns the dominant emotion
+
+## Technologies Used
+- Python
+- Flask
+- IBM Watson NLP API
+
 ## Features
-- Detects emotions from input text
-- Uses Watson NLP library
-- ## Author
-- Jackson Johansen
+- Emotion detection from user input
+- Error handling for blank input
+- Web interface using Flask
+
+## Author
+Jackson Johansen
